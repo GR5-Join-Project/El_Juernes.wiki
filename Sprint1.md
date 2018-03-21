@@ -7,17 +7,14 @@
 
 
 #  Daily Meting
-* Roberto: CCS
+
+## Daily Meeting 21-03-2018
+ * Roberto: CCS
 * Ricard: Enviar la noticia al redactor en cap
 * Arnau: Crear HTML assignació de redactor.
 * Ferran: 
-* Adrià: 
+* Adrià: HTML per enviar un article
 
-## Daily Meeting 21-03-2018
- 
-* a
-* b
-* c 
 #  Sprint Review
 
 #  Sprint Retrospective
