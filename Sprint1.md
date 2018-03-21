@@ -3,7 +3,7 @@
 
 *Tareas dels sprint:
 
-*file:///home/adricasi/Imatges/Captura%20de%202018-03-21%2010-07-10.png
+![](https://github.com/GR5-Join-Project/El_Juernes/blob/master/img/Sprint1.png)
 
 
 #  Daily Meting
