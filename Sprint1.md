@@ -9,11 +9,18 @@
 #  Daily Meting
 
 ## Daily Meeting 21-03-2018
-* Roberto: CCS
-* Ricard: Enviar la noticia al redactor en cap
 * Arnau: Crear HTML assignació de redactor.
 * Ferran: Reencaminament a la pàgina personal de l'usuari en fer el login.
+* Roberto: CCS
+* Ricard: Enviar la noticia al redactor en cap
 * Adrià: HTML Hom redactor cap.
+
+## Daily Meeting 22-3-2018
+* Arnau: Quality Gateway 
+* Ferran: Quality Gateway 
+* Roberto: Elaboració d'entrevista
+* Ricard: Elaboració d'entrevista
+* Adrià: UML
 
 #  Sprint Review
 
