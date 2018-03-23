@@ -22,6 +22,11 @@
 * Ricard: Elaboració d'entrevista
 * Adrià: UML
 
+## Daily Meeting 23-3-2018
+* Ferran: Quality Gateway
+* Ricard: Relacionar els diferents rols amb els usuaris i les pantalles d'inici de cada usuari.
+* Adrià: Relacionar els diferents rols amb els usuaris i les pantalles d'inici de cada usuari.
+
 #  Sprint Review
 
 #  Sprint Retrospective
