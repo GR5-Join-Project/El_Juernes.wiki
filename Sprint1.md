@@ -28,8 +28,9 @@
 * Adrià: Relacionar els diferents rols amb els usuaris i les pantalles d'inici de cada usuari.
 
 ## Daily Meeting 29-3-2018
-* Ferran: Gestió i millora de la qualitat.
 * Arnau: Crear plantilla de la notícia amb l'assignació del redactor.
+* Ferran: Gestió i millora de la qualitat.
+* Roberto: CSS.
 * Ricard: Registrar a la BD l'assignació del redactor a notícia i relacionar-ho amb les vistes.
 * Adrià: Crear plantilla de la notícia amb l'assignació del redactor.
 
