@@ -11,21 +11,27 @@
 ## Daily Meeting 21-03-2018
 * Arnau: Crear HTML assignació de redactor.
 * Ferran: Reencaminament a la pàgina personal de l'usuari en fer el login.
-* Roberto: CCS
-* Ricard: Enviar la noticia al redactor en cap
+* Roberto: CCS.
+* Ricard: Enviar la noticia al redactor en cap.
 * Adrià: HTML Hom redactor cap.
 
 ## Daily Meeting 22-3-2018
-* Arnau: Quality Gateway 
-* Ferran: Quality Gateway 
-* Roberto: Elaboració d'entrevista
-* Ricard: Elaboració d'entrevista
-* Adrià: UML
+* Arnau: Quality Gateway. 
+* Ferran: Quality Gateway.
+* Roberto: Elaboració d'entrevista.
+* Ricard: Elaboració d'entrevista.
+* Adrià: UML.
 
 ## Daily Meeting 23-3-2018
-* Ferran: Quality Gateway
+* Ferran: Quality Gateway.
 * Ricard: Relacionar els diferents rols amb els usuaris i les pantalles d'inici de cada usuari.
 * Adrià: Relacionar els diferents rols amb els usuaris i les pantalles d'inici de cada usuari.
+
+## Daily Meeting 29-3-2018
+* Ferran: Gestió i millora de la qualitat.
+* Arnau: Crear plantilla de la notícia amb l'assignació del redactor.
+* Ricard: Registrar a la BD l'assignació del redactor a notícia i relacionar-ho amb les vistes.
+* Adrià: Crear plantilla de la notícia amb l'assignació del redactor.
 
 #  Sprint Review
 
