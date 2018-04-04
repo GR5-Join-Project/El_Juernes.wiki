@@ -35,5 +35,10 @@
 * Adrià: Crear plantilla de la notícia amb l'assignació del redactor.
 
 #  Sprint Review
+AL finalitzar la revisió del primer prototip, s'han identificat les millores següents:
+* Millorar la navegació i la interfície en especial el CSS.
+* Modificar el nom del boto d'inici.
+* Canviar la pàgina d'inici home per la que mostri els articles del Juernes.
+
 
 #  Sprint Retrospective
