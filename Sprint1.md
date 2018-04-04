@@ -42,3 +42,7 @@ AL finalitzar la revisió del primer prototip, s'han identificat les millores se
 
 
 #  Sprint Retrospective
+
+* S'ha de vigilar l'assignació de tasques que tinguin dependències entre si. No s'hauria d'assignar la tasca B si aquesta té dependències amb la A i no està acabada la A.
+
+* En general bé, s'hauria de millorar l'assignació de tasques i elaborar un esquema de dependències entre tasques que ajudi a una millor assignació d'aquestes. 
