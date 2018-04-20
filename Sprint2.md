@@ -15,6 +15,14 @@ Ferran Martínez: Sprint Planning
 Ricard Zapater: Sprint Planning
 Arnau Tallaví: Sprint Planning 
 
+## Daily Meeting 20-04-2018
+Adrià Casals: Development - Disseny Prototip Interfaz, Creació app rating articles Redactor Cap 
+Roberto Colomina: Development - Millora de la interficie i css
+Ferran Martínez: Project Management
+Ricard Zapater: Development - Disseny Entorn Reporter Gràfic
+Arnau Tallaví: Sleep planing
+
+
 #  Sprint Review
 
 
