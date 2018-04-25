@@ -23,6 +23,15 @@
 * Arnau Tallaví: Sleep planning
 
 
+## Daily Meeting 25-04-2018
+* Adrià Casals: Development redactor en cap html articles rodents per prioritats
+* Roberto Colomina: CSS
+* Ferran Martínez: Project Management, Development comunicación amb reporter gráfic. 
+* Ricard Zapater: Development espai del maquetador. 
+* Arnau Tallaví: Development comunicación amb reporter gráfic. 
+
+
+
 #  Sprint Review
 
 
