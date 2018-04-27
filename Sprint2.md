@@ -26,11 +26,16 @@
 ## Daily Meeting 25-04-2018
 * Adrià Casals: Development redactor en cap html articles rodents per prioritats
 * Roberto Colomina: CSS
-* Ferran Martínez: Project Management, Development comunicación amb reporter gráfic. 
+* Ferran Martínez: Project Management, Development comunicació amb reporter gráfic. 
 * Ricard Zapater: Development espai del maquetador. 
-* Arnau Tallaví: Development comunicación amb reporter gráfic. 
+* Arnau Tallaví: Development comunicació amb reporter gráfic. 
 
-
+## Daily Meeting 27-04-2018
+* Adrià Casals: Development redactor en cap html articles rodents per prioritats prt. 2
+* Roberto Colomina: CSS 
+* Ferran Martínez: General Work 
+* Ricard Zapater: Development - Filtres Banc de imatges
+* Arnau Tallaví: Sleep planning prt. 2
 
 #  Sprint Review
 
