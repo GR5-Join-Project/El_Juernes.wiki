@@ -37,6 +37,15 @@
 * Ricard Zapater: Development - Filtres Banc de imatges
 * Arnau Tallaví: Sleep planning prt. 2
 
+## Daily Meeting 02-05-2018
+* Adrià Casals: Merging features
+* Roberto Colomina: Dissenyant Interficies
+* Ferran Martínez: Merging Features
+* Ricard Zapater: Dissenyant Interficies
+* Arnau Tallaví: Sleep planning prt. 3 
+
+
+
 #  Sprint Review
 
 
