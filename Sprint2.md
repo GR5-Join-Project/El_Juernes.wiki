@@ -38,9 +38,9 @@
 * Arnau Tallaví: Sleep planning prt. 2
 
 ## Daily Meeting 02-05-2018
-* Adrià Casals: Merging features
+* Adrià Casals: Merging features - Dev: Suprimir article Redactor en cap
 * Roberto Colomina: Dissenyant Interficies
-* Ferran Martínez: Merging Features
+* Ferran Martínez: Merging Features - Dev: Sistema de missatges amb Reporter Gràfic
 * Ricard Zapater: Dissenyant Interficies
 * Arnau Tallaví: Sleep planning prt. 3 
 
