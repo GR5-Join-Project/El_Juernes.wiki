@@ -44,6 +44,12 @@
 * Ricard Zapater: Dissenyant Interficies
 * Arnau Tallaví: Sleep planning prt. 3 
 
+## Daily Meeting 03-05-2018
+* Adrià Casals: Requeriments No funcionals
+* Roberto Colomina: Requeriments No funcionals
+* Ferran Martínez: Requeriments No funcionals
+* Ricard Zapater: Requeriments No funcionals
+* Arnau Tallaví: Requeriments No funcionals
 
 
 #  Sprint Review
