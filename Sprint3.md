@@ -1,4 +1,8 @@
 #  Sprint planning
+* Metodologia de planificació:
+
+
+* Tasques del tercer sprint:
 
 #  Daily Meeting
 ## Daily Meeting 07-05-2018
