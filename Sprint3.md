@@ -6,11 +6,10 @@
 
 #  Daily Meeting
 ## Daily Meeting 07-05-2018
-* Roberto Colomina: Quality plan i Design review and program inspection, 
+* Roberto Colomina: Quality plan i Design review.
 * Adrià Casals: Quality plan
 * Ferran Martínez: Quality plan
 * Ricard Zapater: Quality plan
-* Arnau Tallaví: Sleep quality 
 
 # Sprint Review
 
