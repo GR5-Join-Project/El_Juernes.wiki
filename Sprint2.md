@@ -58,6 +58,8 @@ A nivell de prototip, després d'acabar aquest segon sprint, s'ha identificat el
 * Millorar menu lateral
 * Proporcionar un look-and-feel més consistent entre algunes pantalles de feedback d'accions.
 
+En definitiva, els principals aspectes a millorar a nivell de prototip segueixen essent a la banda de Front End. La part de back-end continua essent consistent i ben implementada. 
+
 # Sprint Retrospective
 Per tal de fer una valoració de la feina realitzada durant aquest sprint, així com del rendiment, metodologies emprades i objectius i fites assolides, s'ha realitzat una trobada entre els developers de l'equip, en la qual s'ha arribat a les següents conclusions:
 * No s'ha pogut acabar amb tots els issues planejats per aquest sprint, concretament no s'ha pogut implementar el següent: El redactor en cap vol saber la càrrega de treball d'un redactor. Aquest fet ha estat degut al fet que aquest issue en concret, tenia una prioritat baixa i no se li ha donat la mateixa importància que als altres. Tal com s'ha desenvolupat aquest sprint, s'ha hagut de prioritzar en funcionalitats amb una importància més vital per al sistema. El temps que hagués comportat implementar aquesta feature hagués estat mal invertit i hagués comportat problemes de _Gold Plating_.
