@@ -52,8 +52,14 @@
 * Arnau Tallaví: Requeriments No funcionals
 
 
-#  Sprint Review
+# Sprint Review
+A nivell de prototip, després d'acabar aquest segon sprint, s'ha identificat els següents punts per a tenir en consideració en les següents iteracions per tal de millorar la qualitat dels següents prototips i del producte final.
 
+* Millorar menu lateral
+* Proporcionar un look-and-feel més consistent entre algunes pantalles de feedback d'accions.
 
+# Sprint Retrospective
+Per tal de fer una valoració de la feina realitzada durant aquest sprint, així com del rendiment, metodologies emprades i objectius i fites assolides, s'ha realitzat una trobada entre els developers de l'equip, en la qual s'ha arribat a les següents conclusions:
+* No s'ha pogut acabar amb tots els issues planejats per aquest sprint, concretament no s'ha pogut implementar el següent: El redactor en cap vol saber la càrrega de treball d'un redactor. Aquest fet ha estat degut al fet que aquest issue en concret, tenia una prioritat baixa i no se li ha donat la mateixa importància que als altres. Tal com s'ha desenvolupat aquest sprint, s'ha hagut de prioritzar en funcionalitats amb una importància més vital per al sistema. El temps que hagués comportat implementar aquesta feature hagués estat mal invertit i hagués comportat problemes de _Gold Plating_.
 
-#  Sprint Retrospective
+* A nivell d'organització de tasques i repartiment de feina i responsabilitats, considerem que pel proper sprint, s'hauria d'aconseguir que aquestes estiguessin equitativament repartides i que la situació en la qual alguns membres de l'equip es trobessin amb un pes de feina desproporcionat respecte a altres membres, no es produís. Així mateix, si un membre de l'equip ha de realitzar tasques que tenen dependències amb tasques assignades a un altre membre de l'equip, hauria de realitzar la seva feina, per tal que el projecte pogués avançar sense interrupcions.
