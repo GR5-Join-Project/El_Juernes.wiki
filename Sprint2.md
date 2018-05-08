@@ -1,5 +1,5 @@
 #  Sprint planning
-* Metodologia de planificació: En base les entrevistes realitzades als diferents empleats del Juernes, estimem user stories a les que associem una prioritat i estimem el temps d'implementació amb la tècnica planning poker. Seguidament, de les user stories extraiem subfuncionalitats que seran necessàries implementar abans que la user story, estimem el temps d'implementació d'aquestes particions i reajustem el temps de les user stories.
+* Metodologia de planificació: En base les entrevistes realitzades als diferents empleats del Juernes, estimem user stories a les que associem una prioritat i estimem el temps d'implementació amb la tècnica agile poker. Seguidament, de les user stories extraiem subfuncionalitats que seran necessàries implementar abans que la user story, estimem el temps d'implementació d'aquestes particions i reajustem el temps de les user stories.
 
 * Tasques del segon sprint:
 
