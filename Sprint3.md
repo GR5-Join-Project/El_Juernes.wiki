@@ -18,6 +18,12 @@
 * Ferran Martínez: Sprint planning
 * Ricard Zapater: Sprint planning
 
+## Daily Meeting 09-05-2018
+* Adrià Casals: Redactor visualitza les noticies amb comentaris i testing
+* Ferran Martínez: Implementar funcions maquetador i quality plan
+* Ricard Zapater: Redactor en cap visualitza llistat de noticies a punt de vençer i testing
+* Roberto Colomina: Redactor en cap visualitza llistat de noticies a punt de vençer i design reviews
+* Arnau Tallaví: Desing reviews
 
 # Sprint Review
 
