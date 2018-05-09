@@ -55,6 +55,13 @@
 # Sprint Review
 A nivell de prototip, després d'acabar aquest segon sprint, s'ha identificat els següents punts per a tenir en consideració en les següents iteracions per tal de millorar la qualitat dels següents prototips i del producte final.
 
+* Millorar la visualització del reporter gràfic, redactor en cap i redactor.
+* Afegir desplegable per a cada grup de notícies agrupat per prioritat.
+* Separar les notícies per blocs per millorar la visualització.
+* Remodelar el flux perquè es pugi un fitxer i que es pugui descarregar.
+* Afegir un pas final de lliurament al redactor cap.
+* Canviar botó "enviar" per "enviar al redactor cap".
+* Afegir funcionalitat de selecció d'imatges per al redactor cap
 * Millorar menu lateral
 * Proporcionar un look-and-feel més consistent entre algunes pantalles de feedback d'accions.
 
