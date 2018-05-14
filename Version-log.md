@@ -52,7 +52,7 @@ ElJuernes 2.15:
 * El redactor elegeix les imatges que li ha passat el reporter gràfic
 
 ElJuernes 2.16:
-*Informació de la correctesa d'assignar una notícia i d'enviar un article
+* Informació de la correctesa d'assignar una notícia i d'enviar un article
 
 ElJuernes 2.17:
 * Redactor accepta i envia imatges
