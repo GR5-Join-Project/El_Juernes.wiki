@@ -104,3 +104,7 @@
   * Espai de maquetació on el maquetador es pot descarregar l'arxiu i introduir el text
   * Espai de previsualització del format de l'article
   * Botons per tornar enrere a totes les planes
+
+* ElJuernes 3.5:
+  * Redirecció de home del copywriter a nova template
+  * Llistat de notícies a punt de vèncer el termini
