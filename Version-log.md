@@ -1,8 +1,8 @@
-ElJuernes 1.x:
+### ElJuernes 1.x:
 * ElJuernes 1.0:
   * Primer Sprint
 
-EJuernes2.x
+### EJuernes2.x
 * ElJuernes 2.0:
   * Redirecció inici
   * Models actualitzats amb __str__
@@ -61,6 +61,8 @@ EJuernes2.x
 
 * ElJuernes 2.18:
   * Informació de la correctesa d'enviar un article i el redactor cap pot descarregar l'article
+
+### ElJuernes 3.x:
 
 * ElJuernes 3.0:
   * Redirecció inici
