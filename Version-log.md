@@ -108,3 +108,10 @@
 * ElJuernes 3.5:
   * Redirecció de home del copywriter a nova template
   * Llistat de notícies a punt de vèncer el termini
+
+* ElJuernes 3.6
+  * Eliminat nombre d'imatges rebudes en el home
+
+* ElJuernes 3.7
+  * Behave base
+  * Test de login
