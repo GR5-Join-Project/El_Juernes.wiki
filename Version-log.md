@@ -116,7 +116,7 @@
   * Behave base
   * Test de login
 
-* ElJuerenes 3.8
+* ElJuernes 3.8
   * Llista de notícies pendents de validació
   * Publicar notícies al home
   * Diferents visualitzacions de notícies publicades segons si un usuari està identificat o no
