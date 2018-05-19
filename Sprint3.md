@@ -25,6 +25,21 @@
 * Roberto Colomina: Redactor en cap visualitza llistat de noticies a punt de vençer i design reviews
 * Arnau Tallaví: Desing reviews
 
+## Daily Meeting 14-05-2018
+* Adrià Casals: Design reviews
+* Arnau Tallaví: Design reviews
+* Ferran Martínez: Penjar notícies al home
+* Ricard Zapater: Redactor visualitza llistat de noticies a punt de vençer
+* Roberto Colomina: Redactor visualitza llistat de noticies a punt de vençer
+
+## Daily Meeting 18-05-2018
+* Adrià Casals: Testing
+* Ferran Martínez: Implementar banners
+* Ricard Zapater: Redactor en cap visualitza càrrega de treball dels redactors
+* Roberto Colomina: Implementar bootstrap
+
 # Sprint Review
+
+
 
 # Sprint Retrospective
