@@ -38,6 +38,13 @@
 * Ricard Zapater: Redactor en cap visualitza càrrega de treball dels redactors
 * Roberto Colomina: Implementar bootstrap
 
+## Daily Meeting 21-05-2018
+* Adrià Casals: Testing
+* Ferran Martínez: Correcció d'errors
+* Ricard Zapater: Correcció d'errors i testing
+* Roberto Colomina: Bootstrap i program inspection
+
+
 # Sprint Review
 
 
