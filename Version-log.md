@@ -128,3 +128,11 @@
 * ElJuernes 3.10
   * El redactor en cap visualitza les imatges d'un article a validar
   * El redactor cap valida i envia les imatges d'un article a validar
+
+* ElJuernes 3.11
+  * Bootstrap
+  * Notícies que han vençut el termini apareix la compta enrere amb roig
+
+* ElJuernes 3.12
+  * Vencer el plaç amb roig
+  * Redactor pot entregar un article sense imatges
