@@ -121,3 +121,10 @@
   * Publicar notícies al home
   * Diferents visualitzacions de notícies publicades segons si un usuari està identificat o no
   * Permetre articles llargs amb una imatge només
+
+* ElJuernes 3.9 
+  * Banners
+
+* ElJuernes 3.10
+  * El redactor en cap visualitza les imatges d'un article a validar
+  * El redactor cap valida i envia les imatges d'un article a validar
