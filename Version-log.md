@@ -142,5 +142,8 @@
   * Notícies urgents
 
 * ElJuernes 3.14
-  * Test behave del redactor cap assigna una notícia a un redactor.
+  * Test behave del redactor cap assigna una notícia a un redactor
   * Ordenar notícies
+
+* ElJuernes 3.15
+  * Redactor penja article però encara no l'envia al Redactor en cap
