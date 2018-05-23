@@ -136,3 +136,11 @@
 * ElJuernes 3.12
   * Vencer el plaç amb roig
   * Redactor pot entregar un article sense imatges
+
+* ElJuernes 3.13
+  * Correcció d'errors de Maquetador
+  * Notícies urgents
+
+* ElJuernes 3.14
+  * Test behave del redactor cap assigna una notícia a un redactor.
+  * Ordenar notícies
