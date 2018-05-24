@@ -44,6 +44,12 @@
 * Ricard Zapater: Correcció d'errors i testing
 * Roberto Colomina: Bootstrap i program inspection
 
+## Daily Meeting 23-05-2018
+* Adrià Casals: Testing i redactor puja un article però no l'envia
+* Ferran Martínez: Correcció d'errors
+* Arnau Tallaví: Correcció d'errors
+* Ricard Zapater: Correcció d'errors i testing
+* Roberto Colomina: Redactor puja un article però no l'envia
 
 # Sprint Review
 
