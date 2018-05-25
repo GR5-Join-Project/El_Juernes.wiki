@@ -187,7 +187,11 @@
 
 * ElJuernes 4.2
   * Afegir desplegable per prioritat al redactor en cap  
-  * Breadcrumbs maquetador
+  * Breadcrumbs Maquetador
+
+* ElJuernes 4.3
+  * Arreglar home del Maquetador
+
 
 
 
