@@ -52,7 +52,17 @@
 * Roberto Colomina: Redactor puja un article però no l'envia
 
 # Sprint Review
+A nivell de prototip, després d'acabar aquest tercer sprint, s'ha identificat els següents punts per a tenir en consideració en les següents iteracions per tal de millorar la qualitat dels següents prototips i del producte final.
+* Poblar la base de dades
+* Només assignar el height de les imatges per mantenir la relació d'aspecte
+* Centrar les imatges en els articles publicat
+* Justificar text de l'article publicat
 
+En definitiva, són millores força senzilles d'implementar però que afegeixen valor al producte final.
 
 
 # Sprint Retrospective
+Per tal de fer una valoració de la feina realitzada durant aquest sprint, així com del rendiment, metodologies emprades i objectius i fites assolides, s'ha realitzat una trobada entre els developers de l'equip, en la qual s'ha arribat a les següents conclusions:
+
+* Ha millorat el control de dependències en l'assignació de tasques
+* Hem pogut fer una gran millora de la interfície
