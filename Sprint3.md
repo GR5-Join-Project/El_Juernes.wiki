@@ -51,6 +51,13 @@
 * Ricard Zapater: Correcció d'errors i testing
 * Roberto Colomina: Redactor puja un article però no l'envia
 
+## Daily Meeting 25-05-2018
+* Adrià Casals: Correcció d'errors de redactor puja un article però no l'envia
+* Ferran Martínez: Sprint retrospective
+* Arnau Tallaví: Sprint retrospective
+* Ricard Zapater: Correcció d'errors i Sprint retrospective.
+* Roberto Colomina: Sprint retrospective
+
 # Sprint Review
 A nivell de prototip, després d'acabar aquest tercer sprint, s'ha identificat els següents punts per a tenir en consideració en les següents iteracions per tal de millorar la qualitat dels següents prototips i del producte final.
 * Poblar la base de dades
