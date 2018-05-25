@@ -147,3 +147,46 @@
 
 * ElJuernes 3.15
   * Redactor penja article però encara no l'envia al Redactor en cap
+
+* ElJuernes 4.0
+  * Guardar data d'assignació
+  * Redirecció de home a nova template
+  * Llistat de notícies a punt de vèncer el termini
+  * El redactor accedeix a un article concret amb comentaris.
+  * Traducció al català
+  * Llista de notícies per maquetar
+  * Espai de notícia individual
+  * Espai de maquetació on el maquetador es pot descarregar l'arxiu i introduir el text
+  * Espai de previsualització del format de l'article
+  * Botons per tornar enrere a totes les planes
+  * Redirecció de home del copywriter a nova template
+  * Llistat de notícies a punt de vèncer el termini
+  * Eliminat nombre d'imatges rebudes en el home
+  * Behave base
+  * Test de login
+  * Llista de notícies pendents de validació
+  * Publicar notícies al home
+  * Diferents visualitzacions de notícies publicades segons si un usuari està identificat o no
+  * Permetre articles llargs amb una imatge només
+  * Banners
+  * El redactor en cap visualitza les imatges d'un article a validar
+  * El redactor cap valida i envia les imatges d'un article a validar
+  * Bootstrap
+  * Notícies que han vençut el termini apareix la compta enrere amb roig
+  * Vencer el plaç amb roig
+  * Redactor pot entregar un article sense imatges
+  * Correcció d'errors de Maquetador
+  * Notícies urgents
+  * Test behave del redactor cap assigna una notícia a un redactor
+  * Ordenar notícies
+  * Redactor penja article però encara no l'envia al Redactor en cap
+
+* ElJuernes 4.1
+  * Behave Redactor demana imatges
+
+* ElJuernes 4.2
+  * Afegir desplegable per prioritat al redactor en cap  
+  * Breadcrumbs maquetador
+
+
+
