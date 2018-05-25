@@ -2,7 +2,7 @@
 * ElJuernes 1.0:
   * Primer Sprint
 
-### EJuernes2.x
+### EJuernes 2.x
 * ElJuernes 2.0:
   * Redirecció inici
   * Models actualitzats amb __str__
@@ -148,6 +148,7 @@
 * ElJuernes 3.15
   * Redactor penja article però encara no l'envia al Redactor en cap
 
+### EJuernes 4.x
 * ElJuernes 4.0
   * Guardar data d'assignació
   * Redirecció de home a nova template
